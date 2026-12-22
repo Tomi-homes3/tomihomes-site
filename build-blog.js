@@ -10,7 +10,7 @@ const ROOT = __dirname;
 const POSTS_DIR = path.join(ROOT, 'posts');
 const TEMPLATE = path.join(ROOT, 'blog-template.html');
 const BLOG_PAGE = path.join(ROOT, 'blog.html');
-const SITE_URL = 'https://imaginative-kangaroo-c59e1b.netlify.app';
+const SITE_URL = 'https://sunsanctuaries.com';
 
 // The three posts that were already on the site before the automation.
 const EXISTING_POSTS = [
@@ -146,7 +146,7 @@ function buildPost(post, template, others) {
   const cat = post.category || 'Living in Arizona';
   const tagClass = TAG_CLASSES[cat.toLowerCase()] || 't-life';
   const author = post.author || 'Tomi Homes';
-  const url = `${SITE_URL}/${post.slug}.html`;
+  const url = `${SITE_URL}/${post.slug}`;
   const desc = post.meta || post.excerpt || '';
   const words = post.body.split(/\s+/).length;
   const mins = Math.max(1, Math.round(words / 200));
