@@ -1,0 +1,47 @@
+# robots.txt for https://sunsanctuaries.com
+# Sun Sanctuaries by Tomi Homes
+# Allows standard search engines and major AI / answer-engine crawlers.
+# Nothing that should be indexed is blocked.
+
+User-agent: *
+Allow: /
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Microsoft Bing (also powers Copilot and other AI search experiences)
+User-agent: Bingbot
+Allow: /
+
+# OpenAI search and crawling
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://sunsanctuaries.com/sitemap.xml

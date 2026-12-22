@@ -1,0 +1,59 @@
+# Permanent redirects from duplicate .html URLs to the clean URLs this site serves.
+# Netlify serves an existing static file instead of an unforced redirect, so these rules use 301!.
+# A mid-path splat such as /*.html is not valid Netlify redirect syntax; each page is listed.
+# /index.html is listed first so it maps to / rather than /index.
+# Form success pages are not redirected: forms POST to those .html action URLs, and a 301 can drop the POST.
+
+/index.html  /  301!
+
+/13705-w-gunsight-dr.html  /13705-w-gunsight-dr  301!
+/2261-e-shea-blvd.html  /2261-e-shea-blvd  301!
+/4532-e-thistle-landing-dr.html  /4532-e-thistle-landing-dr  301!
+/500-w-clarendon-ave.html  /500-w-clarendon-ave  301!
+/agent-referral.html  /agent-referral  301!
+/alice.html  /alice  301!
+/anthem.html  /anthem  301!
+/arcadia.html  /arcadia  301!
+/arizona-real-estate-questions-haunted-house-disclosure.html  /arizona-real-estate-questions-haunted-house-disclosure  301!
+/blog.html  /blog  301!
+/blog-template.html  /blog-template  301!
+/buy.html  /buy  301!
+/cave-creek.html  /cave-creek  301!
+/central-phoenix.html  /central-phoenix  301!
+/chandler.html  /chandler  301!
+/contact.html  /contact  301!
+/donate.html  /donate  301!
+/drop-us-a-like.html  /drop-us-a-like  301!
+/explore.html  /explore  301!
+/flagstaff.html  /flagstaff  301!
+/gilbert.html  /gilbert  301!
+/glendale.html  /glendale  301!
+/goodyear.html  /goodyear  301!
+/halloween-weekend-phoenix-arizona-things-to-do.html  /halloween-weekend-phoenix-arizona-things-to-do  301!
+/is-2026-a-good-time-to-buy-a-home-in-phoenix.html  /is-2026-a-good-time-to-buy-a-home-in-phoenix  301!
+/maricopa.html  /maricopa  301!
+/megan.html  /megan  301!
+/mesa.html  /mesa  301!
+/move-to-arizona-haunted-spots-you-can-visit.html  /move-to-arizona-haunted-spots-you-can-visit  301!
+/north-phoenix.html  /north-phoenix  301!
+/paradise-valley.html  /paradise-valley  301!
+/peoria.html  /peoria  301!
+/phoenix.html  /phoenix  301!
+/privacy.html  /privacy  301!
+/probate.html  /probate  301!
+/queen-creek.html  /queen-creek  301!
+/relocation.html  /relocation  301!
+/scottsdale.html  /scottsdale  301!
+/sedona.html  /sedona  301!
+/sell.html  /sell  301!
+/south-phoenix.html  /south-phoenix  301!
+/stage-house-for-sale-mistakes-arizona.html  /stage-house-for-sale-mistakes-arizona  301!
+/sun-city.html  /sun-city  301!
+/surprise.html  /surprise  301!
+/team.html  /team  301!
+/tempe.html  /tempe  301!
+/tomi.html  /tomi  301!
+/tour-homes.html  /tour-homes  301!
+/tucson.html  /tucson  301!
+/waterfall-hikes-in-arizona.html  /waterfall-hikes-in-arizona  301!
+/will-arizona-home-prices-drop-in-2026.html  /will-arizona-home-prices-drop-in-2026  301!
