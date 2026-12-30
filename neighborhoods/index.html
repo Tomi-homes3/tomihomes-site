@@ -71,7 +71,7 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:0.01em}
 .sec-sub{font-size:15px;color:#555;max-width:640px;line-height:1.7}
 
 /* FOOTER */
-.footer{background:#021e27;padding:4rem 3rem 2rem}
+.footer{background:#021e27;padding:4rem 3rem 5.5rem}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;max-width:1180px;margin-left:auto;margin-right:auto}
 .f-logo{font-family:var(--font-display);font-size:28px;font-weight:900;color:var(--yellow);letter-spacing:.08em}
 .f-ss{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-top:2px;margin-bottom:1rem;opacity:.8}
@@ -94,7 +94,7 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:0.01em}
 .float-cta a:hover{background:#c4552c}
 .float-pulse{width:8px;height:8px;border-radius:50%;background:var(--yellow);flex-shrink:0}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@media(max-width:600px){.footer-top{grid-template-columns:1fr}.footer{padding:3rem 1.5rem 2rem}}
+@media(max-width:600px){.footer-top{grid-template-columns:1fr}.footer{padding:3rem 1.5rem 6.5rem}}
 @media(max-width:960px){.footer-top{grid-template-columns:1fr 1fr}}
 
 .dd-wide{min-width:280px}
@@ -157,12 +157,12 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:0.01em}
 .guide-card{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(2,71,87,.1);overflow:hidden;min-height:100%;transition:transform .2s ease,box-shadow .2s ease}
 .guide-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(2,71,87,.1)}
 .guide-card img{width:100%;height:168px;object-fit:cover}
-.guide-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:6px;flex:1}
+.guide-body{padding:1.05rem 1.1rem 1.35rem;display:flex;flex-direction:column;gap:6px;flex:1}
 .guide-name{font-family:var(--font-display);font-size:20px;font-weight:900;text-transform:uppercase;color:var(--deep);line-height:1}
 .guide-desc{font-size:13.5px;color:#4d5f63;line-height:1.55;flex:1}
 .guide-go{font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-top:6px}
 @media(max-width:960px){.guide-grid{grid-template-columns:repeat(2,1fr)}.region,.intro{padding-left:1.25rem;padding-right:1.25rem}}
-@media(max-width:600px){.guide-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.guide-grid{grid-template-columns:1fr}.guide-card{scroll-margin-bottom:88px}.guide-go{padding-bottom:4px}}
 
 .faq{padding:4rem 3rem;background:var(--off-white)}
 .faq-inner{max-width:760px;margin:0 auto}
@@ -299,7 +299,7 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:0.01em}
 .drawer .d-group a.d-sub:last-child{margin-bottom:.4rem}
 .drawer .d-link:hover,.drawer .d-group a.d-sub:hover{color:var(--yellow,#fecc57)}
 .drawer .d-link:focus-visible,.drawer .d-sub:focus-visible{outline:2px solid var(--yellow,#fecc57);outline-offset:2px}
-@media(max-width:600px){.float-cta{right:auto;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:600px){.float-cta{display:none}}
 </style>
 </head>
 <body>
@@ -412,8 +412,8 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:0.01em}
   <div class="guide-grid">
     <a class="guide-card" href="/phoenix"><img src="/phoenix-hero.jpg" alt="Downtown Phoenix buildings along a city street, Arizona" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">Phoenix</div><p class="guide-desc">Arizona's capital and the Valley's core city, with historic neighborhoods, a growing downtown, and housing from condos to single-family homes.</p><span class="guide-go">Read the Phoenix guide &rarr;</span></div></a>
     <a class="guide-card" href="/central-phoenix"><img src="/explore-phoenix.jpg" alt="Palm-lined downtown Phoenix street with high-rise buildings, Arizona" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">Central Phoenix</div><p class="guide-desc">The city's historic core, with tree-lined bungalow streets, light rail access, and downtown arts and dining.</p><span class="guide-go">Read the Central Phoenix guide &rarr;</span></div></a>
-    <a class="guide-card" href="/north-phoenix"><img src="/explore-hero.jpg" alt="Camelback Mountain rising above desert homes and palms in the Phoenix area" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">North Phoenix</div><p class="guide-desc">The northern part of Phoenix, with newer master-planned communities, desert preserve access, and a more spread-out street pattern.</p><span class="guide-go">Read the North Phoenix guide &rarr;</span></div></a>
-    <a class="guide-card" href="/south-phoenix"><img src="/explore-maricopa.jpg" alt="Prickly pear cactus in front of a painted door and white wall in Arizona" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">South Phoenix</div><p class="guide-desc">South of downtown across the Salt River, bordered by South Mountain Park, with single-family homes and newer development in Laveen.</p><span class="guide-go">Read the South Phoenix guide &rarr;</span></div></a>
+    <a class="guide-card" href="/north-phoenix"><img src="/goodyear-hero.jpg" alt="Saguaro cactus against a pale Arizona sky" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">North Phoenix</div><p class="guide-desc">The northern part of Phoenix, with newer master-planned communities, desert preserve access, and a more spread-out street pattern.</p><span class="guide-go">Read the North Phoenix guide &rarr;</span></div></a>
+    <a class="guide-card" href="/south-phoenix"><img src="/mesa-hero.jpg" alt="Courtyard patio with a small pool, plants, and open glass doors" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">South Phoenix</div><p class="guide-desc">South of downtown across the Salt River, bordered by South Mountain Park, with single-family homes and newer development in Laveen.</p><span class="guide-go">Read the South Phoenix guide &rarr;</span></div></a>
     <a class="guide-card" href="/arcadia"><img src="/explore-arcadia.jpg" alt="Camelback Mountain rising above Arcadia homes in Phoenix" width="800" height="450" loading="lazy"><div class="guide-body"><div class="guide-name">Arcadia</div><p class="guide-desc">An unincorporated area between central Phoenix and Old Town Scottsdale, known for citrus-grove history, Camelback views, and larger lots.</p><span class="guide-go">Read the Arcadia guide &rarr;</span></div></a>
   </div>
 </section>
